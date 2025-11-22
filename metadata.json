@@ -1,0 +1,5 @@
+{
+  "name": "Douyin Script Extractor",
+  "description": "Upload a video to extract spoken transcripts and generate professional shooting scripts using Gemini AI.",
+  "requestFramePermissions": []
+}
